@@ -13,6 +13,8 @@ file whenever the domain setting changes, and losing it drops the domain.
 
 - `index.html` is the whole site. Markup, styles and content in one file.
 - `assets/hero.jpg` is the photo band under the header. Landscape, about 2048px wide.
+- `favicon.ico`, `assets/favicon-32.png` and `assets/apple-touch-icon.png` are the
+  site icon, cropped from the Delta Crayfish Club logo to the crayfish and dill.
 - `CNAME`, `robots.txt`, `sitemap.xml` are infrastructure.
 
 ## DNS at Porkbun
