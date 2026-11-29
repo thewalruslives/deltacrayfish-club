@@ -28,10 +28,7 @@ www, one CNAME pointing at `thewalruslives.github.io`.
 
 ## Open items
 
-1. Replace `assets/hero.jpg` with a kräftskiva table shot. Cold crayfish on paper
-   with dill. The current photo is a live rinse and reads as a hot boil, which
-   argues against the copy.
-2. Paste the Markit order link in the two places marked PASTE MARKIT LINK HERE.
-3. Add the Instagram handle once it exists.
-4. Decide the contact address. The page currently lists a mailbox on another
+1. Paste the Markit order link in the two places marked PASTE MARKIT LINK HERE.
+2. Add the Instagram handle once it exists.
+3. Decide the contact address. The page currently lists a mailbox on another
    domain.
