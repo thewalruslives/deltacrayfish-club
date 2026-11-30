@@ -34,8 +34,13 @@ Both "Place a deposit" buttons (hero and contact section) link to the Markit
 product at https://markitai.com/e/i6pgqn8R75, which takes the $500 private
 party deposit and the $100 box deposit.
 
+## Dates calendar
+
+The "Available dates" section is drawn by a short script in `index.html`. To
+change dates, edit the `months` list under KRÄFTSKIVA CALENDAR: `partyDays` are
+open party dates, `pickupDays` are box pickup / drop off days. Picking a date
+opens an email to aaron@deltacrayfish.club with the date filled in.
+
 ## Open items
 
 1. Add the Instagram handle once it exists.
-2. Decide the contact address. The page currently lists a mailbox on another
-   domain.
