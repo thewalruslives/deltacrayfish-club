@@ -385,18 +385,24 @@
 
 <script>
 /* =========================================================
-   KRÄFTSKIVA CALENDAR. Edit the dates here.
-   partyDays: days open for a private party.
+   KRÄFTSKIVA CALENDAR.
+   The party season is Aug 1 to Sep 15. BLOCKED lists every season
+   day that is NOT open for a party. It is rewritten each day from
+   the Status column of the bookings Google Sheet (any status other
+   than Open), so edit the sheet rather than this list.
    pickupDays: box pickup / drop off days.
    ========================================================= */
 (function(){
   var EMAIL = 'aaron@deltacrayfish.club';
   var YEAR = 2027;
+  /* BLOCKED-START */
+  var BLOCKED = ["2027-08-05","2027-08-06","2027-08-07","2027-08-17","2027-08-18"];
+  /* BLOCKED-END */
   var months = [
-    {m:7, partyDays:range(1,31,[5,6,7,17,18]), pickupDays:[4,12,19,26]},  // August
-    {m:8, partyDays:range(1,15,[]),            pickupDays:[2,9,16]}         // September
+    {m:7, partyDays:season(7,1,31),  pickupDays:[4,12,19,26]},  // August
+    {m:8, partyDays:season(8,1,15),  pickupDays:[2,9,16]}       // September
   ];
-  function range(a,b,skip){var r=[];for(var d=a;d<=b;d++)if(skip.indexOf(d)<0)r.push(d);return r;}
+  function season(m,a,b){var r=[];for(var d=a;d<=b;d++){var k=YEAR+'-'+String(m+1).padStart(2,'0')+'-'+String(d).padStart(2,'0');if(BLOCKED.indexOf(k)<0)r.push(d);}return r;}
 
   var DOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
   var host=document.getElementById('cal-months');

@@ -36,10 +36,14 @@ party deposit and the $100 box deposit.
 
 ## Dates calendar
 
-The "Available dates" section is drawn by a short script in `index.html`. To
-change dates, edit the `months` list under KRÄFTSKIVA CALENDAR: `partyDays` are
-open party dates, `pickupDays` are box pickup / drop off days. Picking a date
-opens an email to aaron@deltacrayfish.club with the date filled in.
+The "Available dates" section is drawn by a short script in `index.html`. The
+party season is Aug 1 to Sep 15, 2027. `BLOCKED` (between the BLOCKED-START and
+BLOCKED-END markers) lists every season day that is not open for a party.
+
+`BLOCKED` is kept in sync by a daily scheduled task from the bookings Google
+Sheet "Delta Crayfish Club – Kräftskiva 2027 Bookings" (any Status other than
+Open) and from Markit events on those days. Change dates in the sheet, not here.
+Picking a date opens an email to aaron@deltacrayfish.club with the date filled in.
 
 ## Open items
 
