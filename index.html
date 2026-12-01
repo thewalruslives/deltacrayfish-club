@@ -162,6 +162,15 @@
     color:var(--mustard);margin:0 0 10px;padding-top:16px;border-top:2px solid var(--mustard);
   }
   .works p{margin:0;font-size:15.5px;color:#E3D7C2;line-height:1.55}
+  .steps{margin-top:64px;padding-top:52px;border-top:2px solid rgba(229,190,111,.45)}
+  .steps-title{font-family:'Jost',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:clamp(28px,4.2vw,44px);line-height:1.1;color:var(--mustard);text-align:center;margin:0 0 34px}
+  .steps-card{background:rgba(255,255,255,.06);border:1px solid rgba(229,190,111,.35);border-radius:14px;padding:30px 28px}
+  .works .steps-card h4{font-size:20px;letter-spacing:.08em;color:var(--cream-light);margin:0 0 20px;padding:0;border:0}
+  .steps-card ol{margin:0 0 26px;padding:0;list-style:none;counter-reset:step}
+  .steps-card li{counter-increment:step;position:relative;padding-left:48px;margin-bottom:18px;font-size:16px;line-height:1.55;color:#E3D7C2}
+  .steps-card li::before{content:counter(step);position:absolute;left:0;top:-2px;width:32px;height:32px;border-radius:50%;background:var(--red);color:var(--cream-light);font-family:'Jost',sans-serif;font-weight:700;font-size:16px;display:flex;align-items:center;justify-content:center}
+  .steps-card li strong{color:var(--cream-light)}
+  .steps-card a:not(.btn){color:var(--mustard);font-weight:600}
 
   /* terms */
   .terms{background:var(--cream)}
@@ -423,6 +432,32 @@ src="https://www.facebook.com/tr?id=1910196613476431&ev=PageView&noscript=1"
       <div>
         <h4>Ordered to your count</h4>
         <p>Crayfish are ordered to your headcount. We start at a pound and a half a guest and you can add more by the pound.</p>
+      </div>
+    </div>
+    <div class="steps">
+      <h3 class="steps-title">How to book, step by step</h3>
+      <div class="grid2">
+        <div class="steps-card">
+          <h4>To get a box</h4>
+          <ol>
+            <li><strong>Fill out the <a href="https://markitai.com/e/fhVChlqj36" target="_blank" rel="noopener">box request form</a>.</strong> Pick your pickup Thursday and tell us your headcount.</li>
+            <li><strong>Pay the $100 box deposit.</strong> The form takes you straight to the <a href="https://markitai.com/e/i6pgqn8R75" target="_blank" rel="noopener">deposit page</a> when you submit. The deposit is transferable and takes 15% off your final 2027 price.</li>
+            <li><strong>We confirm in spring 2027.</strong> We email you your pickup window and final price once the season calendar is set.</li>
+            <li><strong>Pick up your box on your Thursday.</strong> Keep the crayfish refrigerated and serve within three days, or ask for them frozen.</li>
+          </ol>
+          <a class="btn btn-solid" href="https://markitai.com/e/fhVChlqj36" target="_blank" rel="noopener">Start a box request</a>
+        </div>
+        <div class="steps-card">
+          <h4>To get a private party</h4>
+          <ol>
+            <li><strong>Choose an open date</strong> on the <a href="#dates">calendar</a>. Pickup days work for parties too.</li>
+            <li><strong>Send us your request.</strong> Tap your date on the calendar and press Request a party date, or <a href="mailto:aaron@deltacrayfish.club?subject=Kr%C3%A4ftskiva%20party%20request&amp;body=Date%3A%0ANumber%20of%20guests%3A%0ACity%3A%0AAnything%20else%3A" target="_blank" rel="noopener">email us</a> your date, number of guests and city.</li>
+            <li><strong>Wait for our confirmation.</strong> We reply by email to confirm the date is yours.</li>
+            <li><strong>Pay the $500 party deposit</strong> on the <a href="https://markitai.com/e/i6pgqn8R75" target="_blank" rel="noopener">deposit page</a> to hold the date. It is transferable and takes 15% off your final 2027 price.</li>
+            <li><strong>We plan the details in spring 2027.</strong> On the day, our crew sets up, serves and cleans up. You show up and eat.</li>
+          </ol>
+          <a class="btn btn-solid" href="#dates">Pick a party date</a>
+        </div>
       </div>
     </div>
   </div>
