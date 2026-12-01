@@ -221,7 +221,10 @@
   header.hero .save-contact{margin-top:22px}
   .btn-big{font-size:clamp(17px,2.4vw,21px);padding:22px 44px;background:var(--red);border-color:var(--red);color:var(--cream-light);border-radius:999px}
   .btn-big:hover{background:transparent;color:var(--cream-light)}
-  .save-contact p{margin:12px 0 0;font-size:14px;color:#E3D7C2;font-style:italic}
+  .save-contact{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+  .btn-big-alt{background:var(--mustard);border-color:var(--mustard);color:var(--navy-deep)}
+  .btn-big-alt:hover{background:transparent;color:var(--mustard)}
+  .save-contact p{flex-basis:100%;margin:12px 0 0;font-size:14px;color:#E3D7C2;font-style:italic}
 
   footer{background:var(--navy);color:var(--tan);padding:30px 0;text-align:center;font-size:14px;font-style:italic;border-top:3px solid var(--mustard)}
   footer a{color:var(--mustard)}
@@ -270,6 +273,7 @@
     </div>
     <div class="save-contact">
       <a class="btn btn-big" href="/delta-crayfish-club.vcf">Save our contact</a>
+      <a class="btn btn-big btn-big-alt" href="https://markitai.com/e/czAtei0_dk" target="_blank" rel="noopener">Sign up for updates</a>
     </div>
   </div>
 </header>
@@ -511,7 +515,8 @@
     </div>
     <div class="save-contact">
       <a class="btn btn-big" href="/delta-crayfish-club.vcf">Save our contact</a>
-      <p>Adds Delta Crayfish Club, our email and website to your phone's contacts.</p>
+      <a class="btn btn-big btn-big-alt" href="https://markitai.com/e/czAtei0_dk" target="_blank" rel="noopener">Sign up for updates</a>
+      <p>Save our email and website to your phone, or sign up to hear about the 2027 season.</p>
     </div>
   </div>
 </section>
